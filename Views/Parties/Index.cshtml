@@ -1,0 +1,62 @@
+﻿@model IEnumerable<PartyProject.Models.Party>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Parties</h1>
+@if (ViewBag.MyInvites != null)
+{
+    foreach (var invite in ViewBag.MyInvites)
+    {
+        <div class="alert alert-info">
+            <h4>You're Invited!</h4>
+            <p>You have been invited to <strong>@invite.Party.Description</strong> on @invite.Party.EventDate</p>
+            <p>Will you attend?</p>
+
+            <a asp-controller="Invitations" asp-action="Respond" asp-route-id="@invite.Id" asp-route-status="Accepted" class="btn btn-success">Yes!</a>
+            <a asp-controller="Invitations" asp-action="Respond" asp-route-id="@invite.Id" asp-route-status="Declined" class="btn btn-danger">No</a>
+        </div>
+    }
+}
+
+@if (TempData["UndoId"] != null)
+{
+    <div class="alert alert-warning">
+        <strong>Deleted!</strong> The party has been removed.
+        <a asp-action="UndoDelete" asp-route-id="@TempData["UndoId"]" class="alert-link">Click here to Undo</a>
+    </div>
+}
+@if (TempData["Message"] != null && TempData["UndoId"] == null)
+{
+    <div class="alert alert-success">@TempData["Message"]</div>
+}
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>@Html.DisplayNameFor(model => model.Description)</th>
+            <th>@Html.DisplayNameFor(model => model.EventDate)</th>
+            <th>@Html.DisplayNameFor(model => model.Location)</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@Html.DisplayFor(modelItem => item.Description)</td>
+                <td>@Html.DisplayFor(modelItem => item.EventDate)</td>
+                <td>@Html.DisplayFor(modelItem => item.Location)</td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@item.Id">Edit</a> |
+                    <a asp-action="Details" asp-route-id="@item.Id">Details</a> |
+                    <a asp-action="Delete" asp-route-id="@item.Id">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

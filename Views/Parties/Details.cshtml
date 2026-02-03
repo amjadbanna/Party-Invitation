@@ -1,0 +1,61 @@
+﻿@model PartyProject.Models.Party
+
+@{
+    ViewData["Title"] = "Details";
+    var accepted = Model.Invitations.Count(i => i.Status == PartyProject.Models.ResponseStatus.Accepted);
+    var declined = Model.Invitations.Count(i => i.Status == PartyProject.Models.ResponseStatus.Declined);
+    var pending = Model.Invitations.Count(i => i.Status == PartyProject.Models.ResponseStatus.Pending);
+}
+
+<h1>@Model.Description</h1>
+<p><strong>Date:</strong> @Model.EventDate.ToShortDateString()</p>
+<p><strong>Location:</strong> @Model.Location</p>
+
+<hr />
+
+<div class="card p-3 mb-3 bg-light">
+    <h4>Party Stats</h4>
+    <ul>
+        <li>Going: <strong>@accepted</strong></li>
+        <li>Not Going: <strong>@declined</strong></li>
+        <li>Pending: <strong>@pending</strong></li>
+    </ul>
+</div>
+
+<h4>Guest List</h4>
+<table class="table">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Status</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var invite in Model.Invitations)
+        {
+            <tr>
+                <td>@invite.GuestName</td>
+                <td>@invite.GuestEmail</td>
+                <td>@invite.Status</td>
+                <td>
+                    @if (!invite.IsSent)
+                    {
+                        <a asp-controller="Invitations" asp-action="SendEmail" asp-route-id="@invite.Id" class="btn btn-sm btn-success">Send Invite Email</a>
+                    }
+                    else
+                    {
+                        <span class="badge bg-secondary">Email Sent</span>
+                    }
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<div>
+    <a asp-controller="Invitations" asp-action="Create" asp-route-partyId="@Model.Id" class="btn btn-primary">Add Guest</a> |
+    <a asp-action="Edit" asp-route-id="@Model.Id">Edit Party</a> |
+    <a asp-action="Index">Back to List</a>
+</div>

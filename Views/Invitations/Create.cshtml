@@ -1,0 +1,21 @@
+﻿@model PartyProject.Models.Invitation
+
+<h2>Add Guest</h2>
+
+<form asp-action="Create">
+    @* We hide the PartyId here so the user doesn't have to type it *@
+    <input type="hidden" asp-for="PartyId" value="@ViewBag.PartyId" />
+
+    <div class="form-group">
+        <label>Guest Name</label>
+        <input asp-for="GuestName" class="form-control" />
+        <span asp-validation-for="GuestName" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label>Guest Email</label>
+        <input asp-for="GuestEmail" class="form-control" />
+        <span asp-validation-for="GuestEmail" class="text-danger"></span>
+    </div>
+    <br />
+    <button type="submit" class="btn btn-primary">Save Guest</button>
+</form>

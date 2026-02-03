@@ -1,0 +1,420 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\prema\\OneDrive\\Escritorio\\sample\\Party\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FFBF63C1-BCC5-4161-9430-EA7CDB01A9D9}|PartyProject.csproj|c:\\users\\prema\\onedrive\\escritorio\\sample\\party\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFBF63C1-BCC5-4161-9430-EA7CDB01A9D9}|PartyProject.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFBF63C1-BCC5-4161-9430-EA7CDB01A9D9}|PartyProject.csproj|c:\\users\\prema\\onedrive\\escritorio\\sample\\party\\models\\party.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFBF63C1-BCC5-4161-9430-EA7CDB01A9D9}|PartyProject.csproj|solutionrelative:models\\party.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFBF63C1-BCC5-4161-9430-EA7CDB01A9D9}|PartyProject.csproj|c:\\users\\prema\\onedrive\\escritorio\\sample\\party\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FFBF63C1-BCC5-4161-9430-EA7CDB01A9D9}|PartyProject.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFBF63C1-BCC5-4161-9430-EA7CDB01A9D9}|PartyProject.csproj|c:\\users\\prema\\onedrive\\escritorio\\sample\\party\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FFBF63C1-BCC5-4161-9430-EA7CDB01A9D9}|PartyProject.csproj|solutionrelative:views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFBF63C1-BCC5-4161-9430-EA7CDB01A9D9}|PartyProject.csproj|c:\\users\\prema\\onedrive\\escritorio\\sample\\party\\views\\parties\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FFBF63C1-BCC5-4161-9430-EA7CDB01A9D9}|PartyProject.csproj|solutionrelative:views\\parties\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFBF63C1-BCC5-4161-9430-EA7CDB01A9D9}|PartyProject.csproj|c:\\users\\prema\\onedrive\\escritorio\\sample\\party\\views\\parties\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FFBF63C1-BCC5-4161-9430-EA7CDB01A9D9}|PartyProject.csproj|solutionrelative:views\\parties\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFBF63C1-BCC5-4161-9430-EA7CDB01A9D9}|PartyProject.csproj|c:\\users\\prema\\onedrive\\escritorio\\sample\\party\\views\\parties\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FFBF63C1-BCC5-4161-9430-EA7CDB01A9D9}|PartyProject.csproj|solutionrelative:views\\parties\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFBF63C1-BCC5-4161-9430-EA7CDB01A9D9}|PartyProject.csproj|c:\\users\\prema\\onedrive\\escritorio\\sample\\party\\migrations\\20251203214419_addidentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFBF63C1-BCC5-4161-9430-EA7CDB01A9D9}|PartyProject.csproj|solutionrelative:migrations\\20251203214419_addidentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFBF63C1-BCC5-4161-9430-EA7CDB01A9D9}|PartyProject.csproj|c:\\users\\prema\\onedrive\\escritorio\\sample\\party\\migrations\\20251202042207_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFBF63C1-BCC5-4161-9430-EA7CDB01A9D9}|PartyProject.csproj|solutionrelative:migrations\\20251202042207_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFBF63C1-BCC5-4161-9430-EA7CDB01A9D9}|PartyProject.csproj|c:\\users\\prema\\onedrive\\escritorio\\sample\\party\\views\\parties\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FFBF63C1-BCC5-4161-9430-EA7CDB01A9D9}|PartyProject.csproj|solutionrelative:views\\parties\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFBF63C1-BCC5-4161-9430-EA7CDB01A9D9}|PartyProject.csproj|c:\\users\\prema\\onedrive\\escritorio\\sample\\party\\models\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFBF63C1-BCC5-4161-9430-EA7CDB01A9D9}|PartyProject.csproj|solutionrelative:models\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFBF63C1-BCC5-4161-9430-EA7CDB01A9D9}|PartyProject.csproj|c:\\users\\prema\\onedrive\\escritorio\\sample\\party\\controllers\\partiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFBF63C1-BCC5-4161-9430-EA7CDB01A9D9}|PartyProject.csproj|solutionrelative:controllers\\partiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFBF63C1-BCC5-4161-9430-EA7CDB01A9D9}|PartyProject.csproj|c:\\users\\prema\\onedrive\\escritorio\\sample\\party\\views\\parties\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FFBF63C1-BCC5-4161-9430-EA7CDB01A9D9}|PartyProject.csproj|solutionrelative:views\\parties\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFBF63C1-BCC5-4161-9430-EA7CDB01A9D9}|PartyProject.csproj|c:\\users\\prema\\onedrive\\escritorio\\sample\\party\\controllers\\invitationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFBF63C1-BCC5-4161-9430-EA7CDB01A9D9}|PartyProject.csproj|solutionrelative:controllers\\invitationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFBF63C1-BCC5-4161-9430-EA7CDB01A9D9}|PartyProject.csproj|c:\\users\\prema\\onedrive\\escritorio\\sample\\party\\views\\invitations\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FFBF63C1-BCC5-4161-9430-EA7CDB01A9D9}|PartyProject.csproj|solutionrelative:views\\invitations\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFBF63C1-BCC5-4161-9430-EA7CDB01A9D9}|PartyProject.csproj|c:\\users\\prema\\onedrive\\escritorio\\sample\\party\\models\\invitation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFBF63C1-BCC5-4161-9430-EA7CDB01A9D9}|PartyProject.csproj|solutionrelative:models\\invitation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFBF63C1-BCC5-4161-9430-EA7CDB01A9D9}|PartyProject.csproj|c:\\users\\prema\\onedrive\\escritorio\\sample\\party\\models\\partydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFBF63C1-BCC5-4161-9430-EA7CDB01A9D9}|PartyProject.csproj|solutionrelative:models\\partydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFBF63C1-BCC5-4161-9430-EA7CDB01A9D9}|PartyProject.csproj|c:\\users\\prema\\onedrive\\escritorio\\sample\\party\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FFBF63C1-BCC5-4161-9430-EA7CDB01A9D9}|PartyProject.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFBF63C1-BCC5-4161-9430-EA7CDB01A9D9}|PartyProject.csproj|c:\\users\\prema\\onedrive\\escritorio\\sample\\party\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFBF63C1-BCC5-4161-9430-EA7CDB01A9D9}|PartyProject.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFBF63C1-BCC5-4161-9430-EA7CDB01A9D9}|PartyProject.csproj|c:\\users\\prema\\onedrive\\escritorio\\sample\\party\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FFBF63C1-BCC5-4161-9430-EA7CDB01A9D9}|PartyProject.csproj|solutionrelative:views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFBF63C1-BCC5-4161-9430-EA7CDB01A9D9}|PartyProject.csproj|c:\\users\\prema\\onedrive\\escritorio\\sample\\party\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFBF63C1-BCC5-4161-9430-EA7CDB01A9D9}|PartyProject.csproj|solutionrelative:models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFBF63C1-BCC5-4161-9430-EA7CDB01A9D9}|PartyProject.csproj|c:\\users\\prema\\onedrive\\escritorio\\sample\\party\\partyproject.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FFBF63C1-BCC5-4161-9430-EA7CDB01A9D9}|PartyProject.csproj|solutionrelative:partyproject.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFBF63C1-BCC5-4161-9430-EA7CDB01A9D9}|PartyProject.csproj|c:\\users\\prema\\onedrive\\escritorio\\sample\\party\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FFBF63C1-BCC5-4161-9430-EA7CDB01A9D9}|PartyProject.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Party.cs",
+              "DocumentMoniker": "C:\\Users\\prema\\OneDrive\\Escritorio\\sample\\Party\\Models\\Party.cs",
+              "RelativeDocumentMoniker": "Models\\Party.cs",
+              "ToolTip": "C:\\Users\\prema\\OneDrive\\Escritorio\\sample\\Party\\Models\\Party.cs",
+              "RelativeToolTip": "Models\\Party.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T01:32:59.564Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d84ee353-0bef-5a41-a649-8f89aca5d84d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\prema\\OneDrive\\Escritorio\\sample\\Party\\Views\\Invitations\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Invitations\\Create.cshtml",
+              "ToolTip": "C:\\Users\\prema\\OneDrive\\Escritorio\\sample\\Party\\Views\\Invitations\\Create.cshtml",
+              "RelativeToolTip": "Views\\Invitations\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-03T22:21:44.443Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\prema\\OneDrive\\Escritorio\\sample\\Party\\Views\\Parties\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Parties\\Index.cshtml",
+              "ToolTip": "C:\\Users\\prema\\OneDrive\\Escritorio\\sample\\Party\\Views\\Parties\\Index.cshtml",
+              "RelativeToolTip": "Views\\Parties\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T02:47:30.791Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\prema\\OneDrive\\Escritorio\\sample\\Party\\Views\\Parties\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Parties\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\prema\\OneDrive\\Escritorio\\sample\\Party\\Views\\Parties\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Parties\\Edit.cshtml",
+              "ViewState": "AgIAABQAAABginzWDRolwCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T02:53:46.74Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20251202042207_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\prema\\OneDrive\\Escritorio\\sample\\Party\\Migrations\\20251202042207_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251202042207_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\prema\\OneDrive\\Escritorio\\sample\\Party\\Migrations\\20251202042207_InitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20251202042207_InitialCreate.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwB0AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T04:22:07.886Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "20251203214419_AddIdentity.cs",
+              "DocumentMoniker": "C:\\Users\\prema\\OneDrive\\Escritorio\\sample\\Party\\Migrations\\20251203214419_AddIdentity.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251203214419_AddIdentity.cs",
+              "ToolTip": "C:\\Users\\prema\\OneDrive\\Escritorio\\sample\\Party\\Migrations\\20251203214419_AddIdentity.cs",
+              "RelativeToolTip": "Migrations\\20251203214419_AddIdentity.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAQwEEAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T21:44:19.526Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\prema\\OneDrive\\Escritorio\\sample\\Party\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\prema\\OneDrive\\Escritorio\\sample\\Party\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-03T21:47:12.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\prema\\OneDrive\\Escritorio\\sample\\Party\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\prema\\OneDrive\\Escritorio\\sample\\Party\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T04:08:36.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\prema\\OneDrive\\Escritorio\\sample\\Party\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\prema\\OneDrive\\Escritorio\\sample\\Party\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T01:41:58.203Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\prema\\OneDrive\\Escritorio\\sample\\Party\\Views\\Parties\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Parties\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\prema\\OneDrive\\Escritorio\\sample\\Party\\Views\\Parties\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Parties\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T02:55:09.144Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\prema\\OneDrive\\Escritorio\\sample\\Party\\Views\\Parties\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Parties\\Details.cshtml",
+              "ToolTip": "C:\\Users\\prema\\OneDrive\\Escritorio\\sample\\Party\\Views\\Parties\\Details.cshtml",
+              "RelativeToolTip": "Views\\Parties\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T02:53:51.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\prema\\OneDrive\\Escritorio\\sample\\Party\\Views\\Parties\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Parties\\Create.cshtml",
+              "ToolTip": "C:\\Users\\prema\\OneDrive\\Escritorio\\sample\\Party\\Views\\Parties\\Create.cshtml",
+              "RelativeToolTip": "Views\\Parties\\Create.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAABwAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T02:51:51.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PartyDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\prema\\OneDrive\\Escritorio\\sample\\Party\\Models\\PartyDbContext.cs",
+              "RelativeDocumentMoniker": "Models\\PartyDbContext.cs",
+              "ToolTip": "C:\\Users\\prema\\OneDrive\\Escritorio\\sample\\Party\\Models\\PartyDbContext.cs",
+              "RelativeToolTip": "Models\\PartyDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T01:29:26.018Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Invitation.cs",
+              "DocumentMoniker": "C:\\Users\\prema\\OneDrive\\Escritorio\\sample\\Party\\Models\\Invitation.cs",
+              "RelativeDocumentMoniker": "Models\\Invitation.cs",
+              "ToolTip": "C:\\Users\\prema\\OneDrive\\Escritorio\\sample\\Party\\Models\\Invitation.cs",
+              "RelativeToolTip": "Models\\Invitation.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwAUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T01:36:52.308Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PartiesController.cs",
+              "DocumentMoniker": "C:\\Users\\prema\\OneDrive\\Escritorio\\sample\\Party\\Controllers\\PartiesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PartiesController.cs",
+              "ToolTip": "C:\\Users\\prema\\OneDrive\\Escritorio\\sample\\Party\\Controllers\\PartiesController.cs",
+              "RelativeToolTip": "Controllers\\PartiesController.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAowFcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T02:01:18.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "InvitationsController.cs",
+              "DocumentMoniker": "C:\\Users\\prema\\OneDrive\\Escritorio\\sample\\Party\\Controllers\\InvitationsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\InvitationsController.cs",
+              "ToolTip": "C:\\Users\\prema\\OneDrive\\Escritorio\\sample\\Party\\Controllers\\InvitationsController.cs",
+              "RelativeToolTip": "Controllers\\InvitationsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:02:31.907Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SeedData.cs",
+              "DocumentMoniker": "C:\\Users\\prema\\OneDrive\\Escritorio\\sample\\Party\\Models\\SeedData.cs",
+              "RelativeDocumentMoniker": "Models\\SeedData.cs",
+              "ToolTip": "C:\\Users\\prema\\OneDrive\\Escritorio\\sample\\Party\\Models\\SeedData.cs",
+              "RelativeToolTip": "Models\\SeedData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:45:35.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\prema\\OneDrive\\Escritorio\\sample\\Party\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\prema\\OneDrive\\Escritorio\\sample\\Party\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T03:50:27.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\prema\\OneDrive\\Escritorio\\sample\\Party\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\prema\\OneDrive\\Escritorio\\sample\\Party\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T03:02:34.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\prema\\OneDrive\\Escritorio\\sample\\Party\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\prema\\OneDrive\\Escritorio\\sample\\Party\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T04:00:40.69Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\prema\\OneDrive\\Escritorio\\sample\\Party\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\prema\\OneDrive\\Escritorio\\sample\\Party\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T03:50:12.229Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\prema\\OneDrive\\Escritorio\\sample\\Party\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\prema\\OneDrive\\Escritorio\\sample\\Party\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-02T01:42:16.979Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "PartyProject.csproj",
+              "DocumentMoniker": "C:\\Users\\prema\\OneDrive\\Escritorio\\sample\\Party\\PartyProject.csproj",
+              "RelativeDocumentMoniker": "PartyProject.csproj",
+              "ToolTip": "C:\\Users\\prema\\OneDrive\\Escritorio\\sample\\Party\\PartyProject.csproj",
+              "RelativeToolTip": "PartyProject.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-02T01:41:41.102Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
